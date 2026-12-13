@@ -1,4 +1,4 @@
-# ¡Hola! Soy Juan Cruz 👋
+# ¡Hola! Soy Juan Cruz 
 
 Soy un desarrollador apasionado por la tecnología y enfocado principalmente en el desarrollo **Backend**, con sólida experiencia construyendo interfaces tanto para entorno Web como Mobile. 
 
@@ -6,12 +6,12 @@ Mi motor principal en la programación es la **resolución de problemas**. Me fa
 
 ---
 
-### 🚀 Lo que hago y hacia dónde voy
+###  Lo que hago y hacia dónde voy
 
-- 🎓 **Enfoque actual:** Culminar la carrera de Técnico Universitario en Desarrollo de Software en la UP, consolidando los fundamentos teóricos y prácticos.
-- 🌱 **En aprendizaje constante:** Actualmente con el objetivo de profundizar en **React** para expandir mis herramientas de desarrollo frontend y explorar arquitecturas modernas de interfaz.
+-  **Enfoque actual:** Culminar la carrera de Técnico Universitario en Desarrollo de Software en la UP, consolidando los fundamentos teóricos y prácticos.
+-  **En aprendizaje constante:** Actualmente con el objetivo de profundizar en **React** para expandir mis herramientas de desarrollo frontend y explorar arquitecturas modernas de interfaz.
 
-### 💼 Proyectos Destacados
+###  Proyectos Destacados
 
 - **[Sistema de Gestión de Ventas y Stock](URL_REPO_VENTAS)**
   Solución web diseñada para comercios locales. Permite llevar un registro preciso de transacciones, administración de proveedores y control automatizado de inventario.
@@ -31,7 +31,7 @@ Mi motor principal en la programación es la **resolución de problemas**. Me fa
 
 ---
 
-### 🛠️ Mi Stack Tecnológico
+###  Mi Stack Tecnológico
 
 | Categoría | Tecnologías |
 | :--- | :--- |
