@@ -42,7 +42,7 @@ Mi motor principal en la programación es la **resolución de problemas**. Me fa
 
 ---
 
-### 🤝 Hablemos
+###  Hablemos
 
 Si tienes un problema de negocio que requiera una solución digital, o simplemente quieres conectar sobre tecnología y desarrollo, no dudes en escribirme:
 
